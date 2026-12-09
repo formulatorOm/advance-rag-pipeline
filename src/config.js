@@ -7,7 +7,7 @@ export const config = {
         host: process.env.REDIS_HOST || "127.0.0.1",
         port: Number(process.env.REDIS_PORT) || 6379,
     },
-    drant: {
+    qdrant: {
         url: process.env.QDRANT_URL || "http://127.0.0.1:6333",
         collection: process.env.QDRANT_COLLECTION || "documents",
     },
